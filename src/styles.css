@@ -1,0 +1,47 @@
+#navigation {
+    border: 3px;
+    border-radius: 20px;
+    border-style: solid;
+
+    text-align: justify;
+    max-width: 20vw;
+
+    padding: 10px;
+    margin: 10px;
+}
+
+#image {
+    border-radius: 10px;
+    max-width: 20vw;
+}
+
+.navBtn {
+    font-size: large;
+
+    padding: 5px;
+    margin: 10px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+}
+
+.container-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.menuCard {
+    margin: 20px;
+    padding: 10px;
+    min-width: 15vw;
+
+    text-align: justify;
+
+    border-radius: 10px;
+    border: 3px;
+    border-style: solid;
+}
